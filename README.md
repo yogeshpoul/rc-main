@@ -15,3 +15,19 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
 # rc
+
+Three ways to run it
+1. Look up a user on production by email (the main one you want):
+
+
+npm run reveal -- admin@local.test --remote
+→ fetches that user's encrypted copy from the production DB and prints Password: ...
+
+2. Look up on your local DB:
+
+
+npm run reveal -- admin@local.test
+3. Decrypt a raw blob directly (what you had):
+
+
+npm run reveal -- --blob "GYCBwz0xoLrWj4CM:ehdw27QuJ5jNLkFj6g0Pmtk+lYL3XoeTR8j8gJ2AEHY="

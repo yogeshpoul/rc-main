@@ -12,5 +12,5 @@ IDSPAY_BASE_URL = "https://javabackend.idspay.in/api/v1/prod"
 # We bind the D1 database to the functions API
 [[d1_databases]]
 binding = "DB"
-database_name = "rc-lookup-db"
-database_id = "0bc211d4-27c1-4400-92b0-b254b58ca5a1"
+database_name = "rc-lookup-db-prod"
+database_id = "c6274cfc-360e-4079-8a5a-0ec3d159224b"
